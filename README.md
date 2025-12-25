@@ -1,3 +1,5 @@
+Sentry: A tool that automatically captures and shows production errors with full context so you can fix bugs fast.
+
 # Express + Sentry Integration - How It Works
 
 ## 1. Initialization (Lines 1-20)
